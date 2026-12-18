@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /gamstopfree/go/
+
+Sitemap: https://paypal-casinos.github.io/gamstopfree/sitemap.xml
